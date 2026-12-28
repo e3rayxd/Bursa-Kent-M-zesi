@@ -44,6 +44,7 @@ body {
 .ust-sag {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 10px;
 }
 
@@ -77,6 +78,12 @@ body {
     font-size: 14px;
     font-weight: 600;
     border-bottom: 1px solid #bbf7d0;
+}
+
+.bildirim-hata {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-bottom-color: #fecaca;
 }
 
 .bolum {
@@ -171,7 +178,13 @@ tr:hover {
     background-color: #f9fafb;
 }
 
+.tutar-hucre {
+    white-space: nowrap;
+}
+
 .etiket-grup {
+    display: inline-block;
+    white-space: nowrap;
     background-color: #fef3c7;
     color: #92400e;
     font-size: 11px;
@@ -184,6 +197,7 @@ tr:hover {
 .indirim-yazi {
     color: #b91c1c;
     font-weight: 600;
+    white-space: nowrap;
 }
 
 .genel-toplam td {
@@ -192,14 +206,6 @@ tr:hover {
     font-weight: bold;
     font-size: 15px;
     border-bottom: none;
-}
-
-.alt-bilgi {
-    text-align: center;
-    padding: 16px;
-    font-size: 13px;
-    color: #64748b;
-    background-color: #f8fafc;
 }
 
 .btn-satir-sil {
@@ -214,4 +220,30 @@ tr:hover {
 
 .btn-satir-sil:hover {
     background-color: #fee2e2;
+}
+
+.tablo-kapsayici {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.gecmis-tablo {
+    min-width: 680px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .ust-bilgi,
+    .bolum {
+        padding: 16px;
+    }
+    .form-grup,
+    .form-buton,
+    .btn-kes {
+        width: 100%;
+    }
 }
