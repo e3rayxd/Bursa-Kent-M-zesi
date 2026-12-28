@@ -201,3 +201,17 @@ tr:hover {
     color: #64748b;
     background-color: #f8fafc;
 }
+
+.btn-satir-sil {
+    background: transparent;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.15s ease;
+}
+
+.btn-satir-sil:hover {
+    background-color: #fee2e2;
+}
