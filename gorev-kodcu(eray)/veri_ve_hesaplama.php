@@ -81,7 +81,7 @@ foreach ($gunluk_satislar as $satis) {
     $indirim_tutari = 0;
     $grup_indirimi_var_mi = false;
 
-    if ($adet > 10) {
+    if ($adet > 10 && $birim_fiyat > 0) {
         $grup_indirimi_var_mi = true;
         $indirim_tutari = $ham_tutar * 0.20;
     }
